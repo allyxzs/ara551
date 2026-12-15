@@ -1,0 +1,180 @@
+{
+  "restaurante": "Cantina da Esquina (fictício)",
+  "data": "2026-12-15",
+  "cardapio": [
+    {
+      "prato": "Feijoada completa",
+      "categoria": "prato do dia",
+      "preco": 42.0,
+      "custo": 16.8,
+      "vendidos_dia": 38
+    },
+    {
+      "prato": "Moqueca de peixe",
+      "categoria": "prato do dia",
+      "preco": 58.0,
+      "custo": 27.5,
+      "vendidos_dia": 21
+    },
+    {
+      "prato": "Risoto de cogumelos",
+      "categoria": "prato do dia",
+      "preco": 46.0,
+      "custo": 15.2,
+      "vendidos_dia": 26
+    },
+    {
+      "prato": "Camarão alho e óleo",
+      "categoria": "porção",
+      "preco": 64.0,
+      "custo": 44.0,
+      "vendidos_dia": 12
+    },
+    {
+      "prato": "Salada da casa",
+      "categoria": "entrada",
+      "preco": 28.0,
+      "custo": 9.4,
+      "vendidos_dia": 19
+    },
+    {
+      "prato": "Pudim de leite",
+      "categoria": "sobremesa",
+      "preco": 16.0,
+      "custo": 4.1,
+      "vendidos_dia": 44
+    },
+    {
+      "prato": "Suco natural 500 ml",
+      "categoria": "bebida",
+      "preco": 12.0,
+      "custo": 5.9,
+      "vendidos_dia": 57
+    }
+  ],
+  "mesas": [
+    {
+      "numero": 1,
+      "lugares": 2,
+      "ocupada": true,
+      "consumo": 96.0
+    },
+    {
+      "numero": 2,
+      "lugares": 4,
+      "ocupada": true,
+      "consumo": 184.0
+    },
+    {
+      "numero": 3,
+      "lugares": 4,
+      "ocupada": false,
+      "consumo": 0.0
+    },
+    {
+      "numero": 4,
+      "lugares": 6,
+      "ocupada": true,
+      "consumo": 312.0
+    },
+    {
+      "numero": 5,
+      "lugares": 2,
+      "ocupada": false,
+      "consumo": 0.0
+    },
+    {
+      "numero": 6,
+      "lugares": 4,
+      "ocupada": true,
+      "consumo": 141.0
+    },
+    {
+      "numero": 7,
+      "lugares": 8,
+      "ocupada": false,
+      "consumo": 0.0
+    },
+    {
+      "numero": 8,
+      "lugares": 4,
+      "ocupada": true,
+      "consumo": 203.0
+    }
+  ],
+  "delivery": [
+    {
+      "id": "D-101",
+      "cliente": "Marina",
+      "total": 88.0,
+      "status": "preparando",
+      "minutos": 18
+    },
+    {
+      "id": "D-102",
+      "cliente": "Carlos",
+      "total": 124.0,
+      "status": "saiu",
+      "minutos": 32
+    },
+    {
+      "id": "D-103",
+      "cliente": "Beatriz",
+      "total": 56.0,
+      "status": "saiu",
+      "minutos": 58
+    },
+    {
+      "id": "D-104",
+      "cliente": "Roberto",
+      "total": 142.0,
+      "status": "entregue",
+      "minutos": 41
+    },
+    {
+      "id": "D-105",
+      "cliente": "Lúcia",
+      "total": 73.0,
+      "status": "preparando",
+      "minutos": 9
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Ana",
+      "funcao": "garçom",
+      "turno": "almoço",
+      "folga": false
+    },
+    {
+      "nome": "Bruno",
+      "funcao": "garçom",
+      "turno": "almoço",
+      "folga": false
+    },
+    {
+      "nome": "Clara",
+      "funcao": "cozinha",
+      "turno": "almoço",
+      "folga": false
+    },
+    {
+      "nome": "Diego",
+      "funcao": "garçom",
+      "turno": "jantar",
+      "folga": false
+    },
+    {
+      "nome": "Elisa",
+      "funcao": "bar",
+      "turno": "jantar",
+      "folga": false
+    },
+    {
+      "nome": "Fábio",
+      "funcao": "cozinha",
+      "turno": "jantar",
+      "folga": true
+    }
+  ]
+}
