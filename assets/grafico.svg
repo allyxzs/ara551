@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="308" viewBox="0 0 760 308">
+<rect width="100%" height="100%" fill="#22392e"/>
+<text x="24" y="34" font-family="Georgia,serif" font-size="20" fill="#f3ecd9">Lucro por dia de cada prato (R$)</text>
+<text x="24" y="71" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">Feijoada completa</text>
+<rect x="250" y="56" width="360.0" height="18" fill="#f3ecd9"/>
+<text x="618.0" y="71" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">957.60</text>
+<text x="24" y="105" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">Risoto de cogumelos</text>
+<rect x="250" y="90" width="301.1" height="18" fill="#f3ecd9"/>
+<text x="559.1" y="105" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">800.80</text>
+<text x="24" y="139" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">Moqueca de peixe</text>
+<rect x="250" y="124" width="240.8" height="18" fill="#f3ecd9"/>
+<text x="498.8" y="139" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">640.50</text>
+<text x="24" y="173" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">Pudim de leite</text>
+<rect x="250" y="158" width="196.8" height="18" fill="#f3ecd9"/>
+<text x="454.8" y="173" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">523.60</text>
+<text x="24" y="207" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">Salada da casa</text>
+<rect x="250" y="192" width="132.9" height="18" fill="#f3ecd9"/>
+<text x="390.9" y="207" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">353.40</text>
+<text x="24" y="241" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">Suco natural 500 ml</text>
+<rect x="250" y="226" width="130.7" height="18" fill="#f3ecd9"/>
+<text x="388.7" y="241" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">347.70</text>
+<text x="24" y="275" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">Camarão alho e óleo</text>
+<rect x="250" y="260" width="90.2" height="18" fill="#e8b34b"/>
+<text x="348.2" y="275" font-family="Georgia,serif" font-size="14" fill="#f3ecd9">240.00</text>
+</svg>
